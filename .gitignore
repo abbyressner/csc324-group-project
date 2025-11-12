@@ -35,3 +35,6 @@ Thumbs.db
 
 # Uncomment this if using Unity Collaborate
 # /ProjectSettings/EditorBuildSettings.asset
+
+*.apk
+test_BackUpThisFolder_ButDontShipItWithYourGame/
