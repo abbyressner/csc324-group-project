@@ -1,1 +1,3 @@
-# csc324-group-project
+# Non-Human Vision
+
+Understanding how non-human animals perceive their environment is crucial for research in ecology, vision science, and virtual reality design. Building on the principles of toBeeView, we implement a real-time retinal simulation pipeline inside Unity using shaders. Our system reproduces key elements of animal vision… While our current prototype applies predefined animal parameters, the architecture supports future extensions such as dynamic animal selection and VR-distance-dependent modulation using native depth data from Meta/Oculus headsets. Our work demonstrates that biologically inspired vision transformations can be integrated into modern game engines and XR systems efficiently, enabling new possibilities in VR education, scientific visualization, and virtual ecology.
